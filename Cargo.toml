@@ -1,0 +1,18 @@
+[package]
+name = "ara465"
+version = "0.1.0"
+edition = "2021"
+description = "ARA 465 Fuso — auditor local de datas, fusos horários e relógios, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara465"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara465"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
