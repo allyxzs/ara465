@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="650" viewBox="0 0 820 650">
+<rect width="100%" height="100%" fill="#f3ead8"/>
+<rect x="14" y="14" width="792" height="622" fill="none" stroke="#6b4a2f" stroke-width="3"/>
+<circle cx="150" cy="66" r="34" fill="#fffaf0" stroke="#6b4a2f" stroke-width="4"/>
+<line x1="150" y1="66" x2="135.9" y2="56.5" stroke="#2b2118" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="66" x2="168.6" y2="49.3" stroke="#8c2f39" stroke-width="3" stroke-linecap="round"/>
+<text x="150" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#6b4a2f">SÃO PAULO</text>
+<circle cx="325" cy="66" r="34" fill="#fffaf0" stroke="#6b4a2f" stroke-width="4"/>
+<line x1="325" y1="66" x2="309.7" y2="73.5" stroke="#2b2118" stroke-width="4" stroke-linecap="round"/>
+<line x1="325" y1="66" x2="343.6" y2="49.3" stroke="#8c2f39" stroke-width="3" stroke-linecap="round"/>
+<text x="325" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#6b4a2f">NOVA YORK</text>
+<circle cx="500" cy="66" r="34" fill="#fffaf0" stroke="#6b4a2f" stroke-width="4"/>
+<line x1="500" y1="66" x2="509.5" y2="51.9" stroke="#2b2118" stroke-width="4" stroke-linecap="round"/>
+<line x1="500" y1="66" x2="518.6" y2="49.3" stroke="#8c2f39" stroke-width="3" stroke-linecap="round"/>
+<text x="500" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#6b4a2f">LONDRES</text>
+<circle cx="675" cy="66" r="34" fill="#fffaf0" stroke="#6b4a2f" stroke-width="4"/>
+<line x1="675" y1="66" x2="660.9" y2="56.5" stroke="#2b2118" stroke-width="4" stroke-linecap="round"/>
+<line x1="675" y1="66" x2="693.6" y2="49.3" stroke="#8c2f39" stroke-width="3" stroke-linecap="round"/>
+<text x="675" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#6b4a2f">TÓQUIO</text>
+<text x="410" y="152" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#2b2118">ARA 465 · Fuso — achados da demo por regra (nota 17/100)</text>
+<text x="318" y="199" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#2b2118">Relógio local sem fuso explícito</text>
+<rect x="330" y="182" width="380.0" height="24" rx="3" fill="#b07d2b"/>
+<text x="720.0" y="200" font-family="Georgia, serif" font-size="16" fill="#2b2118">5</text>
+<text x="318" y="243" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#2b2118">Dia tratado como 24 horas fixas</text>
+<rect x="330" y="226" width="304.0" height="24" rx="3" fill="#8c2f39"/>
+<text x="644.0" y="244" font-family="Georgia, serif" font-size="16" fill="#2b2118">4</text>
+<text x="318" y="287" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#2b2118">Conversão manual entre segundos e milissegundos</text>
+<rect x="330" y="270" width="228.0" height="24" rx="3" fill="#b07d2b"/>
+<text x="568.0" y="288" font-family="Georgia, serif" font-size="16" fill="#2b2118">3</text>
+<text x="318" y="331" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#2b2118">Datetime ingênuo, sem fuso</text>
+<rect x="330" y="314" width="152.0" height="24" rx="3" fill="#8c2f39"/>
+<text x="492.0" y="332" font-family="Georgia, serif" font-size="16" fill="#2b2118">2</text>
+<text x="318" y="375" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#2b2118">Formato de data/hora sem offset</text>
+<rect x="330" y="358" width="152.0" height="24" rx="3" fill="#b07d2b"/>
+<text x="492.0" y="376" font-family="Georgia, serif" font-size="16" fill="#2b2118">2</text>
+<text x="318" y="419" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#2b2118">Ano bissexto ou 365 dias calculados na mão</text>
+<rect x="330" y="402" width="76.0" height="24" rx="3" fill="#b07d2b"/>
+<text x="416.0" y="420" font-family="Georgia, serif" font-size="16" fill="#2b2118">1</text>
+<text x="318" y="463" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#2b2118">Datas comparadas como texto</text>
+<rect x="330" y="446" width="76.0" height="24" rx="3" fill="#b07d2b"/>
+<text x="416.0" y="464" font-family="Georgia, serif" font-size="16" fill="#2b2118">1</text>
+<text x="318" y="507" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#2b2118">Log marcado no relógio local</text>
+<rect x="330" y="490" width="76.0" height="24" rx="3" fill="#3f6d5a"/>
+<text x="416.0" y="508" font-family="Georgia, serif" font-size="16" fill="#2b2118">1</text>
+<text x="318" y="551" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#2b2118">Offset fixo escrito no código</text>
+<rect x="330" y="534" width="76.0" height="24" rx="3" fill="#3f6d5a"/>
+<text x="416.0" y="552" font-family="Georgia, serif" font-size="16" fill="#2b2118">1</text>
+<text x="318" y="595" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#2b2118">Parse de data ambíguo (dd/mm × mm/dd)</text>
+<rect x="330" y="578" width="76.0" height="24" rx="3" fill="#8c2f39"/>
+<text x="416.0" y="596" font-family="Georgia, serif" font-size="16" fill="#2b2118">1</text>
+<text x="410" y="622" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#6b4a2f">Cada hora, no seu fuso — 21 achados em 4 arquivos de exemplo</text>
+</svg>

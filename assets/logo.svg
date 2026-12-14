@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
+  <rect width="440" height="220" fill="#3a2a1c"/>
+  <rect x="10" y="10" width="420" height="200" fill="none" stroke="#c9a45c" stroke-width="2"/>
+  <rect x="16" y="16" width="408" height="188" fill="none" stroke="#c9a45c" stroke-width="1"/>
+  <!-- três relógios da recepção -->
+  <g>
+    <circle cx="110" cy="88" r="46" fill="#4a3520"/>
+    <circle cx="110" cy="88" r="41" fill="#fffaf0" stroke="#c9a45c" stroke-width="2"/>
+    <g stroke="#6b4a2f" stroke-width="2.4">
+      <line x1="110" y1="52" x2="110" y2="60"/><line x1="146" y1="88" x2="138" y2="88"/>
+      <line x1="110" y1="124" x2="110" y2="116"/><line x1="74" y1="88" x2="82" y2="88"/>
+    </g>
+    <line x1="110" y1="88" x2="96" y2="72" stroke="#2b2118" stroke-width="4.4" stroke-linecap="round"/>
+    <line x1="110" y1="88" x2="128" y2="66" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="110" cy="88" r="3.6" fill="#8a6a2f"/>
+    <rect x="72" y="142" width="76" height="17" fill="#c9a45c"/>
+    <text x="110" y="155" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" letter-spacing="1.6" fill="#3a2a12">SÃO PAULO</text>
+  </g>
+  <g>
+    <circle cx="220" cy="82" r="52" fill="#4a3520"/>
+    <circle cx="220" cy="82" r="47" fill="#fffaf0" stroke="#c9a45c" stroke-width="2"/>
+    <g stroke="#6b4a2f" stroke-width="2.6">
+      <line x1="220" y1="40" x2="220" y2="49"/><line x1="262" y1="82" x2="253" y2="82"/>
+      <line x1="220" y1="124" x2="220" y2="115"/><line x1="178" y1="82" x2="187" y2="82"/>
+    </g>
+    <line x1="220" y1="82" x2="220" y2="58" stroke="#2b2118" stroke-width="5" stroke-linecap="round"/>
+    <line x1="220" y1="82" x2="244" y2="96" stroke="#2b2118" stroke-width="3.4" stroke-linecap="round"/>
+    <line x1="220" y1="90" x2="204" y2="50" stroke="#8c2f39" stroke-width="1.8"/>
+    <circle cx="220" cy="82" r="4" fill="#8a6a2f"/>
+    <rect x="182" y="142" width="76" height="17" fill="#c9a45c"/>
+    <text x="220" y="155" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" letter-spacing="1.6" fill="#3a2a12">NOVA YORK</text>
+  </g>
+  <g>
+    <circle cx="330" cy="88" r="46" fill="#4a3520"/>
+    <circle cx="330" cy="88" r="41" fill="#fffaf0" stroke="#c9a45c" stroke-width="2"/>
+    <g stroke="#6b4a2f" stroke-width="2.4">
+      <line x1="330" y1="52" x2="330" y2="60"/><line x1="366" y1="88" x2="358" y2="88"/>
+      <line x1="330" y1="124" x2="330" y2="116"/><line x1="294" y1="88" x2="302" y2="88"/>
+    </g>
+    <line x1="330" y1="88" x2="348" y2="100" stroke="#2b2118" stroke-width="4.4" stroke-linecap="round"/>
+    <line x1="330" y1="88" x2="318" y2="62" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="330" cy="88" r="3.6" fill="#8a6a2f"/>
+    <rect x="292" y="142" width="76" height="17" fill="#c9a45c"/>
+    <text x="330" y="155" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" letter-spacing="1.6" fill="#3a2a12">TÓQUIO</text>
+  </g>
+  <text x="220" y="192" text-anchor="middle" font-family="Georgia, serif" font-size="25" letter-spacing="6" fill="#e8cf9a">ARA 465 · FUSO</text>
+</svg>
